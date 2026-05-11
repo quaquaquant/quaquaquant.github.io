@@ -30,7 +30,7 @@ jobs:
           save_period: '00:00:00'
 
       - name: Remove prior deployments
-        uses: strumwolf/delete-deployment-environment@v3
+        uses: strumwolf/delete-deployment-environment@v4
         with:
           token: ${{ github.token }}
           environment: github-pages
